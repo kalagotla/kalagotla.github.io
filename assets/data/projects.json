@@ -1,5 +1,21 @@
 [
   {
+    "id": "agentic-openfoam",
+    "title": "Agentic CFD with OpenFOAM",
+    "description": "An open-source agentic workflow in which a tool-using language model sets up, meshes, solves, and validates OpenFOAM cases through Model Context Protocol (MCP) servers, with every decision recorded in a case report for human review. It was released as the hands-on workshop \"Accelerating CFD Simulations with Agentic AI and OpenFOAM\" at AIAA AVIATION 2026.",
+    "image": "",
+    "meta": "Agentic AI • CFD • Workshop • 2026",
+    "featured": true,
+    "order": 0,
+    "researchAreas": [
+      "Agentic AI for Scientific Computing",
+      "Scientific Machine Learning for Fluids"
+    ],
+    "links": {
+      "github": "https://github.com/kalagotla/agentic-openfoam"
+    }
+  },
+  {
     "id": "bicsnet",
     "title": "Bilateral Inertia-Correction Sparse Network (BICSNet)",
     "description": "A novel bilateral inertia-correction sparse network that achieves 76% error reduction in PIV data correction for oblique shock flows. This physics-aware neural network is specifically designed to correct for inertia bias effects in shock-dominated PIV measurements, trained on comprehensive synthetic datasets and demonstrating robust generalization across different Mach numbers.",
@@ -8,8 +24,9 @@
     "featured": true,
     "order": 1,
     "researchAreas": [
-      "Physics-Aware ML for Fluid Dynamics",
-      "Shock-Dominated PIV Diagnostics"
+      "Scientific Machine Learning for Fluids",
+      "Measurement-Aware Flow Diagnostics",
+      "Uncertainty Quantification"
     ],
     "links": {
       "projectPage": "/pivnet",
@@ -26,13 +43,30 @@
     "featured": true,
     "order": 1.5,
     "researchAreas": [
-      "Physics-Aware ML for Fluid Dynamics",
-      "Shock-Dominated PIV Diagnostics",
+      "Scientific Machine Learning for Fluids",
+      "Measurement-Aware Flow Diagnostics",
       "High-Speed Aerodynamics"
     ],
     "links": {
-      "projectPage": "/bicsnet-shock-interaction"
+      "projectPage": "/bicsnet-shock-interaction",
+      "paper": "https://doi.org/10.1007/s00348-026-04216-z"
     }
+  },
+  {
+    "id": "hemisphere-sbli",
+    "title": "Particle Inertia Effects in Supersonic Hemisphere SBLI",
+    "description": "Mach 2 planar PIV of shock-boundary layer interaction around a wall-mounted hemisphere, compared with RANS simulations coupled to Lagrangian particle tracking. The study separates three tracer regimes (body-scale tracking, centrifuging inside the separation bubble, and inertial lag across shocks) and shows how each one biases the measured separation topology.",
+    "image": "",
+    "meta": "Experiments • RANS + LPT • Florida State University • 2026",
+    "featured": true,
+    "order": 1.7,
+    "researchAreas": [
+      "High-Speed Aerodynamics",
+      "Shock-Boundary Layer Interactions",
+      "Measurement-Aware Flow Diagnostics",
+      "Lagrangian Particle Tracking"
+    ],
+    "links": {}
   },
   {
     "id": "lptlib",
@@ -44,7 +78,8 @@
     "order": 2,
     "researchAreas": [
       "Lagrangian Particle Tracking",
-      "Experimental + Numerical Flow Modeling"
+      "Measurement-Aware Flow Diagnostics",
+      "Uncertainty Quantification"
     ],
     "links": {
       "projectPage": "/lpt",
@@ -61,8 +96,8 @@
     "featured": true,
     "order": 3,
     "researchAreas": [
-      "Shock-Dominated PIV Diagnostics",
-      "Data-Driven Flow Analysis"
+      "Synthetic Data for Experiments",
+      "Measurement-Aware Flow Diagnostics"
     ],
     "links": {
       "projectPage": "/sypiv",
@@ -71,4 +106,3 @@
     }
   }
 ]
-

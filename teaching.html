@@ -22,8 +22,8 @@
   <!-- Font Awesome Icon - CSS-->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <!-- Custom Styles-->
-  <link rel="stylesheet" href="/assets/css/style.css" />
-  <title>Teaching - Dilip Kalagotla | Aerospace Engineer</title>
+  <link rel="stylesheet" href="/assets/css/style.css?v=3" />
+  <title>Teaching - Dilip Kalagotla</title>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-60RKR4PHQY"></script>
@@ -37,10 +37,10 @@
   <!-- Open Graph-->
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Teaching - Dilip Kalagotla | Aerospace Engineer" />
+  <meta property="og:title" content="Teaching - Dilip Kalagotla | Aerospace Engineering, University of Michigan" />
   <meta property="og:description" content="Teaching overview and resources by Dilip Kalagotla, including an introductory DNNs API for students." />
   <meta property="og:url" content="https://kalagotla.github.io/teaching.html" />
-  <meta property="og:site_name" content="Dilip Kalagotla | Aerospace Engineer" />
+  <meta property="og:site_name" content="Dilip Kalagotla | Aerospace Engineering, University of Michigan" />
   <meta property="article:publisher" content="https://kalagotla.github.io/" />
   <meta property="og:image" content="https://kalagotla.github.io/examples/preview.JPG" />
 
@@ -82,6 +82,7 @@
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
         <li><a href="teaching.html" class="active">Teaching</a></li>
         <li><a href="blog/index.html">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -101,30 +102,91 @@
   <main class="main">
     <section class="page-section">
       <div class="container">
-        <h2>Teaching</h2>
-        <p style="margin-bottom: 2rem; color: #666;">This page is a starting point to share teaching materials and resources. My focus areas include Aerodynamic Simulations (numerical analysis), fundamentals of linear algebra, deep neural networks (DNNs), and Python programming.</p>
+        <h2>Teaching and Mentoring</h2>
+        <p style="margin-bottom: 1.5rem; color: var(--text); line-height: 1.8;">I teach the way I do research, starting from a physical question and working toward a computation or measurement that answers it. Students learn compressible flow better when they can see a shock in a schlieren image, predict it with a calculation, and then check both against a simulation. I use open-source code and real experimental data in class so that students leave with tools they can keep using, and I treat AI coding assistants as something to teach with care, including how to verify what they produce.</p>
+
+        <div class="teaching-section">
+          <h3>Courses I am prepared to teach</h3>
+          <ul class="teaching-details">
+            <li><strong>Undergraduate:</strong> fluid mechanics, aerodynamics, compressible flow and gas dynamics, numerical methods and programming for engineers, aerospace laboratory and experimental methods.</li>
+            <li><strong>Graduate:</strong> computational fluid dynamics, high-speed aerodynamics and shock-boundary layer interactions, optical flow diagnostics (PIV, schlieren), uncertainty quantification, scientific machine learning for fluid mechanics.</li>
+            <li><strong>New course:</strong> AI agents for engineering computation, covering tool use, verification gates, and reproducible simulation workflows.</li>
+          </ul>
+        </div>
 
         <div class="teaching-section">
           <h3>Teaching Experience</h3>
+          <div class="teaching-item">
+            <div class="teaching-role">Workshop organizer and instructor, AIAA AVIATION Forum</div>
+            <div class="teaching-dates">June 2026</div>
+            <ul class="teaching-details">
+              <li>Designed and led the 90-minute hands-on workshop "Accelerating CFD Simulations with Agentic AI and OpenFOAM" and released all materials as open source.</li>
+            </ul>
+          </div>
+          <div class="teaching-item">
+            <div class="teaching-role">Co-instructor, DC-QC "Scientific Python for Engineers," FAMU-FSU College of Engineering</div>
+            <div class="teaching-dates">February 2026</div>
+            <ul class="teaching-details">
+              <li>Co-developed and taught a workshop on scientific Python for engineering students and published the curriculum as an open-source repository.</li>
+            </ul>
+          </div>
           <div class="teaching-item">
             <div class="teaching-role">Teaching Assistant, University of Cincinnati</div>
             <div class="teaching-dates">2021 – 2024</div>
             <ul class="teaching-details">
               <li>Developed instructional modules for Aerodynamic Simulations with emphasis on numerical analysis.</li>
-              <li>Created an educational API to introduce DNNs to undergraduate students.</li>
+              <li>Created an educational API to introduce deep neural networks to undergraduate aerospace students.</li>
               <li>Delivered lectures on linear algebra, deep neural networks, and Python programming.</li>
-              <li>Assisted in Biostatistics-I, covering descriptive statistics, ANOVA, t-tests, rates/proportions, and confidence intervals.</li>
+              <li>Assisted in Biostatistics I, covering descriptive statistics, ANOVA, t-tests, rates and proportions, and confidence intervals.</li>
             </ul>
           </div>
         </div>
 
         <div class="teaching-section">
-          <h3>Resources</h3>
+          <h3>Mentoring and Service</h3>
+          <div class="teaching-item">
+            <div class="teaching-role">Lead, Machine Learning for Fluids Research Group, Florida State University</div>
+            <div class="teaching-dates">2025 – 2026</div>
+            <ul class="teaching-details">
+              <li>Built the curriculum and led regular training seminars on machine learning for physics-based fluid systems for students and researchers across FCAAP and the National High Magnetic Field Laboratory.</li>
+            </ul>
+          </div>
+          <div class="teaching-item">
+            <div class="teaching-role">Graduate mentor, Aerospace Engineering, University of Cincinnati</div>
+            <div class="teaching-dates">2017 – 2025</div>
+            <ul class="teaching-details">
+              <li>Mentored master's and PhD students in Linux, git, scientific programming, fluid mechanics, and deep learning, and supported several of them through their master's degrees.</li>
+            </ul>
+          </div>
+          <div class="teaching-item">
+            <div class="teaching-role">Facilitator, AIAA SciTech Idea Challenge Workshop</div>
+            <div class="teaching-dates">January 2025</div>
+            <ul class="teaching-details">
+              <li>Led an ideation session for early-career professionals on "DARPA-hard" aerospace challenges and presented the outcomes at a Forum 360 session.</li>
+            </ul>
+          </div>
+          <div class="teaching-item">
+            <div class="teaching-role">Founder and President, UC Piloting Club</div>
+            <div class="teaching-dates">2019 – 2022 (external advisor since 2022)</div>
+            <ul class="teaching-details">
+              <li>Founded a student flying club in partnership with Sporty's Piloting Academy, which has grown to about 300 members.</li>
+            </ul>
+          </div>
+          <div class="teaching-item">
+            <div class="teaching-role">Peer reviewer</div>
+            <ul class="teaching-details">
+              <li>Physics of Fluids, Measurement Science and Technology, and AIAA AVIATION Forum.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="teaching-section">
+          <h3>Open Teaching Resources</h3>
           <div class="resource-links">
-            <a href="https://github.com/kalagotla/simple_dnns" target="_blank" rel="noopener" class="project-link">
-              <i class="fab fa-github"></i>
-              Intro DNNs API (GitHub)
-            </a>
+            <a href="https://github.com/kalagotla/agentic-openfoam" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Agentic AI and OpenFOAM workshop</a>
+            <a href="https://github.com/kalagotla/dc-qc-sci-python" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Scientific Python for Engineers</a>
+            <a href="https://github.com/kalagotla/simple_dnns" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Intro to DNNs for aerospace sophomores</a>
+            <a href="https://github.com/kalagotla/lptlib-demo" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> lptlib tutorial</a>
           </div>
         </div>
       </div>

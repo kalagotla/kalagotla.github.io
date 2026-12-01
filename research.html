@@ -22,8 +22,8 @@
   <!-- Font Awesome Icon - CSS-->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <!-- Custom Styles-->
-  <link rel="stylesheet" href="/assets/css/style.css" />
-  <title>Research - Dilip Kalagotla | Aerospace Engineer</title>
+  <link rel="stylesheet" href="/assets/css/style.css?v=3" />
+  <title>Research - Dilip Kalagotla | University of Michigan</title>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-60RKR4PHQY"></script>
@@ -37,10 +37,10 @@
   <!-- Open Graph-->
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Research - Dilip Kalagotla | Aerospace Engineer" />
+  <meta property="og:title" content="Research - Dilip Kalagotla | Aerospace Engineering, University of Michigan" />
   <meta property="og:description" content="Research philosophy, projects, and publications by Dilip Kalagotla in computational fluid dynamics, deep learning, and particle image velocimetry." />
   <meta property="og:url" content="https://kalagotla.github.io/research.html" />
-  <meta property="og:site_name" content="Dilip Kalagotla | Aerospace Engineer" />
+  <meta property="og:site_name" content="Dilip Kalagotla | Aerospace Engineering, University of Michigan" />
   <meta property="article:publisher" content="https://kalagotla.github.io/" />
   <meta property="og:image" content="https://kalagotla.github.io/examples/preview.JPG" />
 
@@ -64,7 +64,7 @@
   <meta name="msapplication-TileImage" content="/assets/img/favicon/ms-icon-144x144.png" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="robots" content="index, follow" />
-  <meta name="keywords" content="aerospace engineering, computational fluid dynamics, deep learning, particle image velocimetry, PIV, supersonic flows, physics-aware AI, machine learning, CFD, numerical methods, BICSNet, lptlib, University of Cincinnati" />
+  <meta name="keywords" content="aerospace engineering, computational fluid dynamics, deep learning, particle image velocimetry, PIV, supersonic flows, physics-aware AI, machine learning, CFD, numerical methods, BICSNet, lptlib, agentic AI, University of Michigan" />
   <!-- Google Site Verification for indexing -->
   <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
 </head>
@@ -82,6 +82,7 @@
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="research.html" class="active">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
         <li><a href="teaching.html">Teaching</a></li>
         <li><a href="blog/index.html">Blog</a></li>
         <li><a href="contact.html">Contact</a></li>
@@ -103,35 +104,37 @@
       <div class="container">
         <h2>Research</h2>
         
-        <!-- Research Philosophy -->
+        <!-- Research Vision -->
         <div class="research-philosophy" style="margin-bottom: 4rem;">
-          <h3>Research Philosophy</h3>
-          <div class="philosophy-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0; align-items: center;">
-            <div>
-              <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
-                Understanding complex flow phenomena in aerospace systems requires a multidisciplinary approach that integrates theoretical frameworks, experimental techniques, and numerical simulations. I believe that the traditional Theory-Experiment-Numerical (T-E-N) methodology, while foundational, must evolve to embrace the data-centric paradigm enabled by modern computational capabilities.
-              </p>
-              <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
-                My research philosophy centers on constructing feedback loops between data science and the T-E-N workflow, where physics-aware machine learning models serve as bridges that respect known physical constraints while uncovering patterns difficult to extract through conventional analysis.
-              </p>
+          <h3>Research Vision</h3>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
+            Experiments, simulations, and learned models of fluid flows each carry their own biases. Tracer particles lag the flow they are meant to measure, turbulence closures fail in separated regions, and neural networks extrapolate poorly outside their training data. My research treats these biases as quantities to be modeled rather than ignored, and it builds tools that let each source of information correct the others. The long-term goal of my group will be trustworthy, auditable data-driven fluid mechanics for aerospace systems, with emphasis on high-speed flows where measurements are hardest and errors matter most.
+          </p>
+          <div class="publications" style="max-width: none;">
+            <div class="publication-item">
+              <div class="publication-title">Thrust 1. Measurement-aware learning for experimental fluid mechanics</div>
+              <p class="publication-authors" style="color: var(--text); font-size: 1rem; line-height: 1.7;">Particle image velocimetry in supersonic flows is biased by tracer inertia, and the bias is largest near shocks and separation, which are the features experiments are designed to capture. This thrust couples Lagrangian particle tracking, synthetic image generation, and Bayesian inference to estimate tracer properties and to correct measured velocity fields. BICSNet, a bilateral convolutional network trained on synthetic PIV, reduced inertia bias by up to 58% on Mach 2 shock-interaction data (Experiments in Fluids, 2026). Ongoing work extends this to shock-boundary layer interactions and to calibrated uncertainty for every corrected measurement.</p>
             </div>
-            <div style="text-align: center;">
-              <img src="/assets/img/research-workflow-ten.svg" alt="Traditional T-E-N collaborative workflow" style="max-width: 100%; height: auto; margin-bottom: 1rem;" />
-              <p style="font-size: 0.9rem; color: var(--text-muted); font-style: italic;">Traditional T-E-N Methodology</p>
+            <div class="publication-item">
+              <div class="publication-title">Thrust 2. Agentic AI for auditable scientific computing</div>
+              <p class="publication-authors" style="color: var(--text); font-size: 1rem; line-height: 1.7;">Language-model agents can now set up, run, and post-process simulations, but a result is only useful to engineers when every decision behind it can be inspected and reproduced. This thrust builds agent workflows in which each action is logged, traced to a source, and promoted only after human review. The open-source <a href="https://github.com/kalagotla/agentic-openfoam" target="_blank" rel="noopener">agentic OpenFOAM framework</a> and its AIAA AVIATION 2026 workshop are the first step. At the University of Michigan, this work continues with Prof. Ricardo Vinuesa's group, coupling agents with flow foundation models guided by explainability and causality.</p>
+            </div>
+            <div class="publication-item">
+              <div class="publication-title">Thrust 3. Digital twins that connect experiments and simulations</div>
+              <p class="publication-authors" style="color: var(--text); font-size: 1rem; line-height: 1.7;">A digital twin of a wind-tunnel experiment should know what the instruments can and cannot see. This thrust develops multi-fidelity surrogates, including Gaussian-process and operator-learning models, that carry measurement uncertainty from the diagnostic through to the prediction. The aim is a twin that can suggest the next test condition, flag measurements that disagree with physics, and shorten the loop between experiment and model.</p>
             </div>
           </div>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
+            Open-source software is central to this agenda. Every tool listed below is public, so that students and other groups can reproduce and extend the results.
+          </p>
           <div class="philosophy-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 2rem 0; align-items: center;">
             <div style="text-align: center;">
-              <img src="/assets/img/research-workflow-dsten.svg" alt="Data-centric DS-T-E-N collaborative workflow" style="max-width: 100%; height: auto; margin-bottom: 1rem;" />
-              <p style="font-size: 0.9rem; color: var(--text-muted); font-style: italic;">Data-Centric DS-T-E-N Approach</p>
+              <img src="/assets/img/research-workflow-ten.svg" alt="Traditional theory, experiment, and numerics workflow" style="max-width: 100%; height: auto; margin-bottom: 1rem;" />
+              <p style="font-size: 0.9rem; color: var(--text-muted); font-style: italic;">Traditional theory, experiment, and numerics (T-E-N) workflow</p>
             </div>
-            <div>
-              <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
-                Central to this approach is rigorous uncertainty quantification, particularly in experimental measurements where assumptions and measurement uncertainties can introduce significant biases. By developing comprehensive frameworks that account for empirical information and leveraging physics-informed neural networks, I aim to improve confidence in numerical codes while simultaneously providing deeper insights into the fundamental physics of flows.
-              </p>
-              <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text);">
-                This philosophy drives my work toward creating open-source tools that enable reproducible research and facilitate collaborative efforts between experimentalists and computational analysts.
-              </p>
+            <div style="text-align: center;">
+              <img src="/assets/img/research-workflow-dsten.svg" alt="Data-centric DS-T-E-N workflow" style="max-width: 100%; height: auto; margin-bottom: 1rem;" />
+              <p style="font-size: 0.9rem; color: var(--text-muted); font-style: italic;">Data-centric workflow with feedback from data science (DS-T-E-N)</p>
             </div>
           </div>
           <!-- <div style="margin: 3rem 0; text-align: center;">
@@ -159,21 +162,9 @@
         <!-- Publications -->
         <div class="publications-section">
           <h3>Publications</h3>
-          
-          <div class="publications" style="margin-top: 2rem;">
-            <div class="publication-category" style="text-align: center; padding: 3rem 0;">
-              <p style="font-size: 1.2em; margin-bottom: 2.5rem; color: var(--text);">
-                For a complete list of my publications, please visit my Google Scholar profile:
-              </p>
-              <a href="https://scholar.google.com/citations?user=gwKZo_YAAAAJ&hl=en" 
-                 target="_blank" 
-                 rel="noopener noreferrer"
-                 class="scholar-link">
-                <i class="fas fa-graduation-cap"></i>
-                View Google Scholar Profile
-              </a>
-            </div>
-          </div>
+          <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text); margin-top: 1rem;">
+            See the <a href="publications.html">publications page</a> for journal articles, conference papers, and workshops, or my <a href="https://scholar.google.com/citations?user=gwKZo_YAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.
+          </p>
         </div>
       </div>
     </section>
